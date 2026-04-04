@@ -1,12 +1,12 @@
 {
-  "domain": "integration_blueprint",
-  "name": "Integration blueprint",
+  "domain": "custom_notifications",
+  "name": "Custom notifications",
   "codeowners": [
-    "@ludeeus"
+    "@tetele"
   ],
   "config_flow": true,
-  "documentation": "https://github.com/ludeeus/integration_blueprint",
-  "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/ludeeus/integration_blueprint/issues",
+  "documentation": "https://github.com/tetele/custom-notifications",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/tetele/custom-notifications/issues",
   "version": "0.1.0"
 }
