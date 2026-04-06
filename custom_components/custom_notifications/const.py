@@ -1,4 +1,4 @@
-"""Constants for integration_blueprint."""
+"""Constants for custom_notifications."""
 
 from logging import Logger, getLogger
 
