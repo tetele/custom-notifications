@@ -4,18 +4,68 @@
             "user": {
                 "description": "If you need help with the configuration have a look here: {documentation_url}",
                 "data": {
-                    "username": "Username",
-                    "password": "Password"
+                    "name": "Notifier name"
                 }
-            }
+            },
+            "child_selector": {
+                "menu_options": {
+                    "child": "Add new child",
+                    "done": "Done"
+                },
+                "menu_option_descriptions": {
+                    "child": "Add a new downstream notifier service to which to forward notifications"
+                }
+            },
+            "child": {
+                "title": "Add child notifier for {parent_notifier_name}",
+                "description": "When condition evaluates to true, the notification is forwarded to the notifier",
+                "data": {
+                    "condition": "Condition",
+                    "notifier": "Notifier",
+                    "name": "Notifier name"
+                },
+                "data_description": {
+                    "name": "A name for the downstream notifier for easy reference"
+                }
+            },
+            "done": {}
         },
         "error": {
-            "auth": "Username/Password is wrong.",
-            "connection": "Unable to connect to the server.",
             "unknown": "Unknown error occurred."
         },
         "abort": {
             "already_configured": "This entry is already configured."
+        }
+    },
+    "config_subentries": {
+        "child": {
+            "title": "Downstream notifier: {child_notifier_name}",
+            "step": {
+                "user": {
+                    "title": "Add child notifier for {parent_notifier_name}",
+                    "description": "When condition evaluates to true, the notification is forwarded to the notifier",
+                    "data": {
+                        "condition": "Condition",
+                        "notifier": "Notifier",
+                        "name": "Name"
+                    },
+                    "data_description": {
+                        "name": "A name for the downstream notifier for easy reference"
+                    }
+                },
+                "reconfigure": {
+                    "title": "Edit {child_notifier_name} for {parent_notifier_name}",
+                    "description": "When condition evaluates to true, the notification is forwarded to the notifier",
+                    "data": {
+                        "condition": "Condition",
+                        "notifier": "Notifier",
+                        "name": "Name"
+                    },
+                    "data_description": {
+                        "name": "A name for the downstream notifier for easy reference"
+                    }
+                }
+            }
         }
     }
 }

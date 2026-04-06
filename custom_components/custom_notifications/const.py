@@ -4,5 +4,9 @@ from logging import Logger, getLogger
 
 LOGGER: Logger = getLogger(__package__)
 
-DOMAIN = "integration_blueprint"
-ATTRIBUTION = "Data provided by http://jsonplaceholder.typicode.com/"
+DOMAIN = "custom_notifications"
+
+CONF_CHILDREN = "children"
+CONF_CONDITION = "condition"
+CONF_NOTIFIER = "notifier"
+DEFAULT_NAME = "Custom notifier"
