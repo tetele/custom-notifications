@@ -40,6 +40,7 @@
     "config_subentries": {
         "child": {
             "title": "Downstream notifier: {child_notifier_name}",
+            "entry_type": "Each sub-entry represents a downstream notifier and a condition which, if set, must evaluate to `True` to forward the notification",
             "step": {
                 "user": {
                     "title": "Add child notifier for {parent_notifier_name}",
