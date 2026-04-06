@@ -1,4 +1,4 @@
-"""Adds config flow for Blueprint."""
+"""Adds config flow for Custom notifications."""
 
 from __future__ import annotations
 
@@ -25,7 +25,6 @@ from .const import (
     CONF_NOTIFIER,
     DEFAULT_NAME,
     DOMAIN,
-    LOGGER,
 )
 
 if TYPE_CHECKING:
@@ -118,7 +117,7 @@ CONFIG_FLOW: dict[str, SchemaFlowMenuStep | SchemaFlowFormStep] = {
 
 
 class CustomNotifierFlowHandler(SchemaConfigFlowHandler, domain=DOMAIN):
-    """Config flow for Blueprint."""
+    """Config flow for Custom notifier."""
 
     VERSION = 1
 
